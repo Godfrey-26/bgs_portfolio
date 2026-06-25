@@ -1,6 +1,15 @@
 import './custom.css'
-import TechBranding from './utils/icons_utils'
+import ListingStyle from './utils/icons_utils'
 
+const icons = {
+        "html": "html5-logo-svgrepo-com.svg",
+        "css3": "css3-svgrepo-com.svg",
+        "javascript":"js-svgrepo-com.svg",
+        "php": "php-file-svgrepo-com.svg",
+        "python":"python-127-svgrepo-com.svg",
+        "java": "java-svgrepo-com.svg",
+        "arduino": "arduino-svgrepo-com.svg"    
+   }
 function App() {
   return (
     <>
@@ -25,7 +34,7 @@ function App() {
                     <h2>Technical Stack</h2>
                 </div>
                 
-                <TechBranding />
+                <ListingStyle obj={icons} classname='listing-tech' children_classname='list-thumb'  />
             </div>
             {/*  */}
             <div className="wrapper">

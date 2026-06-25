@@ -116,6 +116,9 @@
 .section-title{
      margin-left: 30px;
 }
-.list-thumb img:nth-child(odd){
+.listing-tech li:nth-child(odd) img{
+    background-color: var(--text-secondary-color);
+}
+.listing-tech li:nth-child(even) img{
     background-color: var(--text-primary-color);
 }
