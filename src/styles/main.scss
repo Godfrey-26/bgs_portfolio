@@ -20,9 +20,18 @@
 ul{
     list-style-type: none;
 }
+
 // landing page profile section
+main .bgs{
+        height: 300px;
+        width: 300px;
+        background-image: url("./bgs.jpeg");
+        background-size: 100% 100%;
+        border-radius: 100%;
+        @include positioning(absolute, 50%, 50%, -53%, -50%);
+    }
 main .profile{
-    @include positioning(absolute, 50%, 50%, -50%, -50%);
+    @include positioning(absolute, 100%, 44%, -50%, -50%);
     & .contents{
         @include flex-display($align: center, $justify: center);
         flex-wrap: wrap;
@@ -62,13 +71,13 @@ main .profile{
 }
 
 main .content-drawer{
-    @include positioning(absolute, 50%, 50%, -50%, 50%);
+    @include positioning(absolute, 80%, 46.8%, -50%, 15%);
     margin-bottom: 2rem;
     padding-bottom: 2rem;
 
     & .wrap-content{
          display: grid;
-         grid-template-columns: auto;
+         grid-template-columns: 1fr;
 
          & .contents-tech-stack .section-title h2{
                  padding: 1rem;           
@@ -100,6 +109,69 @@ main .content-drawer{
                 color: var(--text-primary-color);
               }
          }
+
+         & .projects-section{
+            
+
+            & .title h2{
+                color: var(--text-secondary-color);
+                border-bottom: 1px solid;
+                text-align: left;
+                padding: 1rem;
+                padding-bottom: 3rem;
+                font-weight: var(--font-medium-bold);
+                margin-top: 50px;
+                margin-bottom: 50px;
+                
+            }
+            & .thumbs{
+                
+                @include flex-display(center, center );
+                flex-wrap: wrap;
+                grid-gap: 10px;
+                 
+                & .card{
+                    padding: 0;
+                    box-shadow: 0px 0px 6px var(--text-secondary-color);  
+                    height: 300px;
+                    width: 200px;
+                    & .card-image{
+                        width: 100%;
+                        
+                        & img{
+                            height: 100%;
+                            width: 100%;
+                            object-fit: center;
+                            object-position: center;
+                            -o-object-position: center;
+                        }
+                    }
+                    & .card-body{
+                    padding: 1.5rem;
+                    text-align: center;
+                    p{
+                        padding: 1rem;
+                    }
+                }
+
+                }               
+                
+            }
+
+            & .explore{
+                margin-top: 3rem;
+                a{
+                   color: var(--text-primary-color);
+                   text-decoration: none;
+                   cursor: pointer;
+                   &:hover{
+                     color: var(--text-secondary-color);
+                     font-weight: var(--font-medium-bold);
+                     transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+                   }
+                }
+            }
+         }
          
     }
 }
@@ -117,16 +189,52 @@ main .content-drawer{
     text-align: left;
 }
 
+// thumb-nails
+
+
 @media(min-width: 679px){
     main .content-drawer{
         & .wrap-content{
             
             width: 85vw;
             grid-template-columns: 1fr 1fr;
+            
+             & .listing-tech{
 
+                @include positioning(relative, 40%, 50%, -50%, -50% );
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+           }
         }
     }   
 }
+
+@media(min-width: 758px){
+        main .bgs{
+               @include positioning(absolute, 50%, 53%, -50%, -50%);
+
+        }
+    main .content-drawer{
+         @include positioning(absolute, 80%, 50%, -50%, 35%);
+        & .wrap-content{
+            
+            width: 85vw;
+            grid-template-columns: 1fr 1fr;
+            
+             & .listing-tech{
+
+                @include positioning(relative, 40%, 50%, -50%, -50% );
+                display: flex;
+                flex-wrap: wrap;
+           }
+
+           & .projects-section{
+             grid-column: 1/4;
+           }
+        }
+    }  
+}
+
 
 @media(min-width: 1024px)
 {
@@ -136,20 +244,33 @@ main .content-drawer{
         background-image: url("./bgs.jpeg");
         background-size: 100% 100%;
         border-radius: 100%;
-        @include positioning(absolute, 50%, 33%, -50%, -50%);
+        @include positioning(absolute, 30%, 35%, -50%, 20%);
     }
-    
+    main .profile{
+         @include positioning(absolute, 33%, 50%, -50%, 20%);
+    }
     main .content-drawer{
+        @include positioning(absolute, 55%, 50%, -50%, 30%);
         & .wrap-content{
             width: 60vw;
             grid-template-columns: 1fr 1fr;
 
            & .listing-tech{
 
-                @include positioning(relative, 30%, 50%, -50%, -50% );
+                @include positioning(relative, 34%, 57%, -50%, -50% );
                 display: flex;
                 flex-wrap: wrap;
            }
+
+           & .projects-section{
+            grid-column: 1/4;
+            & .thumbs{
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+           }
         }
-    } 
+
+    }
+    
+    
 }

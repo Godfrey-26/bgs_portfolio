@@ -1,6 +1,6 @@
 :root {
-  --text-primary-color: rgb(76, 76, 231);
-  --text-secondary-color: rgb(243, 82, 24);
+  --text-primary-color: rgb(76, 231, 81);
+  --text-secondary-color: rgb(24, 225, 243);
   /* font weight */
   --font-bolder: 900;
   --font-bold:700;
@@ -24,10 +24,22 @@ ul {
   list-style-type: none;
 }
 
-main .profile {
+main .bgs {
+  height: 300px;
+  width: 300px;
+  background-image: url("./bgs.jpeg");
+  background-size: 100% 100%;
+  border-radius: 100%;
   position: absolute;
   top: 50%;
   left: 50%;
+  transform: translate(-53%, -50%);
+}
+
+main .profile {
+  position: absolute;
+  top: 100%;
+  left: 44%;
   transform: translate(-50%, -50%);
 }
 main .profile .contents {
@@ -68,15 +80,15 @@ main .profile .contents .first {
 
 main .content-drawer {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, 50%);
+  top: 80%;
+  left: 46.8%;
+  transform: translate(-50%, 15%);
   margin-bottom: 2rem;
   padding-bottom: 2rem;
 }
 main .content-drawer .wrap-content {
   display: grid;
-  grid-template-columns: auto;
+  grid-template-columns: 1fr;
 }
 main .content-drawer .wrap-content .contents-tech-stack .section-title h2 {
   padding: 1rem;
@@ -109,6 +121,60 @@ main .content-drawer .wrap-content .wrapper {
 main .content-drawer .wrap-content .wrapper h2 {
   color: var(--text-primary-color);
 }
+main .content-drawer .wrap-content .projects-section .title h2 {
+  color: var(--text-secondary-color);
+  border-bottom: 1px solid;
+  text-align: left;
+  padding: 1rem;
+  padding-bottom: 3rem;
+  font-weight: var(--font-medium-bold);
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+main .content-drawer .wrap-content .projects-section .thumbs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  grid-gap: 10px;
+}
+main .content-drawer .wrap-content .projects-section .thumbs .card {
+  padding: 0;
+  box-shadow: 0px 0px 6px var(--text-secondary-color);
+  height: 300px;
+  width: 200px;
+}
+main .content-drawer .wrap-content .projects-section .thumbs .card .card-image {
+  width: 100%;
+}
+main .content-drawer .wrap-content .projects-section .thumbs .card .card-image img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: center;
+     object-fit: center;
+  object-position: center;
+  -o-object-position: center;
+}
+main .content-drawer .wrap-content .projects-section .thumbs .card .card-body {
+  padding: 1.5rem;
+  text-align: center;
+}
+main .content-drawer .wrap-content .projects-section .thumbs .card .card-body p {
+  padding: 1rem;
+}
+main .content-drawer .wrap-content .projects-section .explore {
+  margin-top: 3rem;
+}
+main .content-drawer .wrap-content .projects-section .explore a {
+  color: var(--text-primary-color);
+  text-decoration: none;
+  cursor: pointer;
+}
+main .content-drawer .wrap-content .projects-section .explore a:hover {
+  color: var(--text-secondary-color);
+  font-weight: var(--font-medium-bold);
+  transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
 
 .card {
   padding: var(--padding-standard);
@@ -128,6 +194,43 @@ main .content-drawer .wrap-content .wrapper h2 {
     width: 85vw;
     grid-template-columns: 1fr 1fr;
   }
+  main .content-drawer .wrap-content .listing-tech {
+    position: relative;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 758px) {
+  main .bgs {
+    position: absolute;
+    top: 50%;
+    left: 53%;
+    transform: translate(-50%, -50%);
+  }
+  main .content-drawer {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, 35%);
+  }
+  main .content-drawer .wrap-content {
+    width: 85vw;
+    grid-template-columns: 1fr 1fr;
+  }
+  main .content-drawer .wrap-content .listing-tech {
+    position: relative;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-wrap: wrap;
+  }
+  main .content-drawer .wrap-content .projects-section {
+    grid-column: 1/4;
+  }
 }
 @media (min-width: 1024px) {
   main .bgs {
@@ -137,9 +240,21 @@ main .content-drawer .wrap-content .wrapper h2 {
     background-size: 100% 100%;
     border-radius: 100%;
     position: absolute;
-    top: 50%;
-    left: 33%;
-    transform: translate(-50%, -50%);
+    top: 30%;
+    left: 35%;
+    transform: translate(-50%, 20%);
+  }
+  main .profile {
+    position: absolute;
+    top: 33%;
+    left: 50%;
+    transform: translate(-50%, 20%);
+  }
+  main .content-drawer {
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, 30%);
   }
   main .content-drawer .wrap-content {
     width: 60vw;
@@ -147,10 +262,16 @@ main .content-drawer .wrap-content .wrapper h2 {
   }
   main .content-drawer .wrap-content .listing-tech {
     position: relative;
-    top: 30%;
-    left: 50%;
+    top: 34%;
+    left: 57%;
     transform: translate(-50%, -50%);
     display: flex;
     flex-wrap: wrap;
+  }
+  main .content-drawer .wrap-content .projects-section {
+    grid-column: 1/4;
+  }
+  main .content-drawer .wrap-content .projects-section .thumbs {
+    grid-template-columns: 1fr 1fr 1fr;
   }
 }/*# sourceMappingURL=main.css.map */

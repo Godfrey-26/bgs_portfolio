@@ -49,12 +49,46 @@ function App() {
                     </div>
             </div>
             
+
+                  {/* Projects section */}
+            <div className="projects-section">
+                  <div className="title">
+                    <h2>Projects</h2>
+                  </div>
+                  {/* thumbs */}
+                  <div className="thumbs">
+                        <div className="card">
+                                <div className="card-image">
+                                  <img src="./bgs.jpeg" alt="" />
+                                </div>
+                                
+                        </div>
+                        
+                        <div className="card">
+                                <div className="card-image">
+                                  <img src="./bgs.jpeg" alt="" />
+                                </div>
+                                
+                        </div>
+                        
+                        <div className="card">
+                                <div className="card-image">
+                                  <img src="./bgs.jpeg" alt="" />
+                                </div>
+                                
+                        </div>
+
+                  </div>
+                  <div className="explore">
+                      <a href="http://">Explore</a>
+                  </div>
+            </div>
+            
         </div>
         
         
        </div>
       
-      {/* contacts */}
       
 
     </main>
