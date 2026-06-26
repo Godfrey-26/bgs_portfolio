@@ -1,4 +1,4 @@
-import './custom.css'
+import './styles/main.css'
 import ListingStyle from './utils/icons_utils'
 
 const icons = {
@@ -15,13 +15,13 @@ function App() {
     <>
     <main className="main">
      {/* landing page  */}
-
+      <div className='bgs'></div>
       {/* Introduction - myself */}
       <div className="profile" id="profilecontainer">
         <div className="contents">
-           <div className="name lastname"><p>Sithole</p></div>
-           <div className="name middle"><p>Godfrey</p></div>
-           <div className="name first"><p>Blessing</p></div>
+           <div className="name lastname">Sithole</div>
+           <div className="name middle">Godfrey</div>
+           <div className="name first">Blessing</div>
         </div>
       </div>
       {/* Tech stack */}
@@ -39,7 +39,7 @@ function App() {
             {/*  */}
             <div className="wrapper">
                     <div className="section-title explore">
-                        <h2>Explore</h2>
+                        <h2>About</h2>
                     </div>
                     <div className="card">
                       <div className="card-body">
@@ -55,6 +55,7 @@ function App() {
        </div>
       
       {/* contacts */}
+      
 
     </main>
       

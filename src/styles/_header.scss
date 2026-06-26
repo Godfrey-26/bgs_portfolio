@@ -1,0 +1,20 @@
+:root{
+    --text-primary-color: rgb(76, 76, 231);
+    --text-secondary-color: rgb(243, 82, 24);
+
+    /* font weight */
+    --font-bolder: 900;
+    --font-bold:700;
+    --font-medium-bold:600;
+    --font-medium: 450;
+    --font-light: 250;
+
+    /* font-sizes */
+    --font-normal: 14px;
+    --font-xlarge: 5rem;
+    --font-large: 3rem; 
+    /* text aligning */
+    /* component spacing */
+    --padding-right-top-right-bottom: .5rem .5rem .25rem;
+    --padding-standard: 0.5rem 0.75rem;
+}

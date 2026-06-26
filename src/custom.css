@@ -100,9 +100,7 @@
     background: #1f2028;
     box-shadow: 0px 0px 6px var(--text-primary-color);  
 }
-.wrapper{
-   
-}
+
 .card{
     padding: var(--padding-standard);
 }
@@ -121,4 +119,18 @@
 }
 .listing-tech li:nth-child(even) img{
     background-color: var(--text-primary-color);
+}
+
+/* media styles */
+
+@media(max-width: 360px){
+    .contents .name{
+        font-size: var(--normal);
+    }
+    .wrap-content, .wrap-content .contents-tech-stack .listing-tech{
+        grid-template-columns:auto ;
+    }
+    .wrap-content .contents-tech-stack .listing-tech{
+        grid-template-columns: 1fr 1fr;
+    }
 }
