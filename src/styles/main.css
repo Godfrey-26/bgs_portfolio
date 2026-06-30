@@ -151,7 +151,7 @@ main .content-drawer .wrap-content .projects-section .thumbs .card .card-image i
   height: 100%;
   width: 100%;
   -o-object-fit: center;
-     object-fit: center;
+  object-fit: center;
   object-position: center;
   -o-object-position: center;
 }
@@ -173,6 +173,7 @@ main .content-drawer .wrap-content .projects-section .explore a {
 main .content-drawer .wrap-content .projects-section .explore a:hover {
   color: var(--text-secondary-color);
   font-weight: var(--font-medium-bold);
+  transition: 1s all ease-in-out;
   transition: cubic-bezier(0.075, 0.82, 0.165, 1);
 }
 
