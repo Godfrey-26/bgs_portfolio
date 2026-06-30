@@ -10,6 +10,12 @@ const icons = {
         "java": "java-svgrepo-com.svg",
         "arduino": "arduino-svgrepo-com.svg"    
    }
+
+const list = {
+     "STEM & Robotics": "Design and teach advanced robotics and computer science curricula.",
+     "AgTech & IoT": "Prototype smart agricultural hardware and sensor-driven solutions.",
+     "Biotech & Software": "Combine software development with research in agricultural biotechnology."
+}   
 function App() {
   return (
     <>
@@ -34,7 +40,7 @@ function App() {
                     <h2>Technical Stack</h2>
                 </div>
                 
-                <ListingStyle obj={icons} classname='listing-tech' children_classname='list-thumb'  />
+                <ListingStyle obj={icons} classname='listing-tech' children_classname='list-thumb'  category='image'/>
             </div>
             {/*  */}
             <div className="wrapper">
@@ -43,7 +49,20 @@ function App() {
                     </div>
                     <div className="card">
                       <div className="card-body">
-                          <p className="text">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Soluta aut eaque, dolorum est nostrum aliquid minima corporis quisquam quod officia optio facilis aspernatur quibusdam beatae vitae quo accusamus ipsam ut?</p>
+                            <div className="card-title text">
+                              <h3>Forensic Scientist | Robotics Instructor | AgTech Innovator</h3>
+                            </div>
+                            <p className="text">
+                              I am a multidisciplinary scientist, technologist, and educator working at the intersection of biology and hardware innovation. Backgrounded in Forensic Science (biochemistry and toxicology), I apply analytical rigor to software development, embedded systems, and STEM education.
+                            </p> 
+                            <p className='text'>
+                              What I Do:
+                            </p> 
+                            <ListingStyle obj={list} classname='listing-item' children_classname='list-item' category='list' />  
+                            <p className='text'>
+                            Driven by curiosity and code, I build practical, tech-driven solutions for real-world impact.
+                            </p>
+                            
                       </div>
                       
                     </div>
